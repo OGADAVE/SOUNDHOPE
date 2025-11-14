@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events | SoundHope Schools</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* EVENTS PAGE */
+    .events-hero {
+      background: url('images/SH-grad.jpg') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+    }
+    .events-hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5);
+    }
+    .events-hero h1 {
+      position: relative;
+      z-index: 1;
+      font-size: 48px;
+    }
+
+    .events-section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+    .events-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+    .event-card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .event-card:hover {
+      transform: translateY(-5px);
+    }
+    .event-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .event-card .content {
+      padding: 20px;
+    }
+    .event-card h3 {
+      margin: 0 0 10px;
+      color: #008000;
+    }
+    .event-card p {
+      color: #555;
+      font-size: 0.95rem;
+      margin-bottom: 15px;
+    }
+    .event-date {
+      display: inline-block;
+      background: #FFD700;
+      color: #333;
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+    <div class="logo-area">
+      <img src="images/soundhope logo.jpeg" alt="SoundHope Schools Logo">
+      <span class="school-name">SoundHope Schools</span>
+    </div>
+
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Links -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#home">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="academics.html">Academics</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="admissions.html">Admissions</a></li>
+      <li><a href="events.html" class="active">Events</a></li>
+      <li><a href="testimonies.html">Testimonies</a></li>
+    </ul>
+  </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="events-hero">
+    <h1>Our Events</h1>
+  </section>
+
+  <!-- EVENTS LIST -->
+  <section class="events-section">
+    <h2 style="text-align:center; margin-bottom:30px;">Recent & Upcoming Events</h2>
+    <div class="events-grid">
+
+      <!-- Event 1 -->
+      <div class="event-card">
+        <img src="images/SH-grad.jpg" alt="Graduation Ceremony">
+        <div class="content">
+          <span class="event-date">July 25, 2025</span>
+          <h3>Graduation Ceremony</h3>
+          <p>Celebrating our graduating Pupils with joy, awards, and performances.</p>
+        </div>
+      </div>
+
+      <!-- Event 2 -->
+      <div class="event-card">
+        <img src="images/SH-cultural.jpg" alt="Cultural Day">
+        <div class="content">
+          <span class="event-date">Oct 12, 2025</span>
+          <h3>Cultural Day</h3>
+          <p>A vibrant day showcasing the diverse cultural heritage of our Pupils.</p>
+        </div>
+      </div>
+
+      <!-- Event 3 -->
+      <div class="event-card">
+        <img src="images/Sh-party.jpg" alt="Open Day">
+        <div class="content">
+          <span class="event-date">Nov 5, 2025</span>
+          <h3>Parents Open Day</h3>
+          <p>Parents engage with teachers and Pupils on academic performance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPCOMING EVENTS -->
+<section class="events-section" style="background:#f9f9f9;">
+  <h2 style="text-align:center; margin-bottom:30px;">Upcoming Events</h2>
+  <div class="events-grid">
+
+    <!-- Upcoming Event 1 -->
+    <div class="event-card">
+      <img src="images/SH-anniversary.jpg" alt="30 Years Anniversary">
+      <div class="content">
+        <span class="event-date">September 2025</span>
+        <h3>30 Years Anniversary Celebration</h3>
+        <p>Join us as we mark three decades of academic excellence, growth, and community impact. A grand celebration with students, staff, parents, and special guests.</p>
+      
+         <!-- 🎥 Embedded YouTube Video -->
+    <div class="video-container">
+      <iframe 
+        width="100%" 
+        height="315" 
+        src="https://www.youtube.com/embed/8SVyKmg0jlY" 
+        title="30 Years Anniversary Celebration"
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+      </iframe>
+    </div>
+      </div>
+    </div>
+
+    <!-- Upcoming Event 2 -->
+    <div class="event-card">
+       <div class="content">
+        <span class="event-date">December 2025</span>
+        <h3>Inauguration of Old Students Association</h3>
+        <p>We proudly launch the SoundHope Schools Alumni Association — reconnecting past students and strengthening the bond of our community.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+ <!-- FOOTER -->
+  <footer>
+  <div class="footer-content">
+    <p>&copy; 2025 SoundHope Schools. All Rights Reserved.</p>
+    
+    <!-- Socials Section -->
+  <div class="social-links">
+  <a href="https://www.facebook.com/profile.php?id=100093695198230" target="_blank"><i class="fab fa-facebook-f"></i></a>
+  <a href="https://twitter.com/YourTwitterHandle" target="_blank"><i class="fab fa-twitter"></i></a>
+  <a href="https://www.instagram.com/soundhope2024?igsh=MWtyb3JreHUydHN3dA==" target="_blank"><i class="fab fa-instagram"></i></a>
+  <a href="https://www.linkedin.com/in/fatmo-monayajo-7337187b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+</div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

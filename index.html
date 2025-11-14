@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoundHope Schools</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+  <nav class="navbar">
+    <div class="logo-area">
+      <img src="images/soundhope logo.jpeg" alt="SoundHope Schools Logo">
+      <span class="school-name">SOUNDHOPE SCHOOLS</span>
+    </div>
+
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Links -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#home" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="academics.html">Academics</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="admissions.html">Admissions</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="testimonies.html">Testimonies</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <!-- Hero Section -->
+<section id="home" class="hero">
+  <div class="hero-slides">
+    <div class="slide active" style="background-image: url('images/SH-class.jpg');"></div>
+    <div class="slide" style="background-image: url('images/school-bg2.jpg');"></div>
+    <div class="slide" style="background-image: url('images/SH-music.jpg');"></div>
+  </div>
+  <div class="hero-content">
+    <h1>Welcome to SoundHope Schools</h1>
+    <p>Empowering young minds through knowledge, discipline, and innovation.</p>
+    <a href="admissions.html" class="btn">Apply Now</a>
+  </div>
+  <div class="dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+</section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+      At SoundHope Schools, we are committed to providing quality education that nurtures
+      character, creativity, and competence. Our mission is to inspire hope and academic
+      excellence in every student.
+    </p>
+    <a href="about.html" class="btn">Learn More</a>
+  </section>
+
+  <!-- Programs -->
+  <section id="programs" class="section">
+    <h2>Our Programs</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Kindergarten</h3>
+        <p>Preparing a gentle start for a lifelong journey. Nurtruring curiosity and creativity in a safe and playful environment.</p>
+      </div>
+      <div class="card">
+        <h3>Nursery</h3>
+        <p>Exploring, discovering and growing. Building stronger literacy and numeracy foundations through fun and engaging learning experiences.</p>
+      </div>
+      <div class="card">
+        <h3>Primary</h3>
+        <p>Developing core academic and social skills for lifelong success while fostering critical thinking and problem-solving Skills.</p>
+      </div>
+    </div>
+    <a href="programs.html#secondary" class="btn">Explore</a>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="section">
+    <h2>Our Gallery</h2>
+    <div class="gallery">
+      <img src="images/SH-class2.jpg" alt="Students in class">
+      <img src="images/SH-robotics.jpg" alt="Robotics">
+      <img src="images/SH-sport.jpg" alt="Sports activities">
+      <img src="images/SH-print.jpg" alt="ICT lab">
+      <img src="images/SH-cultural.jpg" alt="Cultural day event">
+      <img src="images/SH-grad.jpg" alt="Graduation ceremony">
+    </div>
+    <a href="gallery.html" class="btn">View Full Gallery</a>
+  </section>
+
+ <!-- Admissions Section -->
+<section id="admissions" class="admissions">
+  <div class="admissions-container">
+    <h2>ADMISSION IS OPEN!</h2>
+    <p>
+      Admission into all classes is ongoing. You can pick the admission form from our campus
+      between <strong>8:00 am – 4:00 pm</strong> Mondays to Fridays. 
+      Admission is on a first-come, first-served basis.  
+      <br><br>
+      Join SoundHope Schools and unlock your child’s potential.
+    </p>    
+    <a href="admissions.html" class="btn">Start Application</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <form action="https://formspree.io/f/mzzalpqw" method="POST" class="contact-form">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+      <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+
+    <div class="contact-info">
+      <p>Email: Soundhopeschools7@gmail.com, Soundhopeschools3@gmail.com</p>
+      <p>Phone: +234 9030090278</p>
+      <p>189, Ipaja road Abule egun, Baruwa, Ipaja, Lagos, Nigeria.</p>
+      </div>
+  </section>
+
+  <!-- Testimonials -->
+<section id="testimonials" class="section testimonials">
+  <h2>What Parents & Students Say</h2>
+  <div class="testimonial-carousel">
+    <div class="testimonial active">
+      <p>"SoundHope Schools has transformed my son’s confidence and academics. The teachers are dedicated and caring!"</p>
+      <h4>- Mrs. Ade, Parent</h4>
+    </div>
+    <div class="testimonial">
+      <p>"I love my school because we learn in fun and creative ways. Every day is exciting!"</p>
+      <h4>- Chiamaka, Student</h4>
+    </div>
+    <div class="testimonial">
+      <p>"As an alumnus, I can confidently say SoundHope gave me the right foundation for university and life."</p>
+      <h4>- David, Alumni</h4>
+    </div>
+  </div>
+  <div class="testimonial-dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+  <a href="testimonies.html" class="btn">Read More Testimonials</a>
+</section>
+
+  <footer>
+  <div class="footer-content">
+    <p>&copy; 2025 SoundHope Schools. All Rights Reserved.</p>
+    
+   <!-- Socials Section -->
+<section class="socials">
+  <h2>Connect With Us</h2>
+  <p>Follow SoundHope Schools on our social media platforms:</p>
+  <div class="social-links">
+  <a href="https://www.facebook.com/profile.php?id=100093695198230" target="_blank"><i class="fab fa-facebook-f"></i></a>
+  <a href="https://twitter.com/YourTwitterHandle" target="_blank"><i class="fab fa-twitter"></i></a>
+  <a href="https://www.instagram.com/soundhope2024?igsh=MWtyb3JreHUydHN3dA==" target="_blank"><i class="fab fa-instagram"></i></a>
+  <a href="https://www.linkedin.com/in/fatmo-monayajo-7337187b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+</div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

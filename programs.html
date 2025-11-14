@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programs | SoundHope Schools</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .hero-programs {
+      background: url('images/SH-class.jpg') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+    }
+    .hero-programs::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5);
+      z-index: 0;
+    }
+    .hero-programs h1 {
+      font-size: 3rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .programs-intro {
+      text-align: center;
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .programs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px 20px;
+    }
+
+    .program-card {
+      background: #fff;
+      padding: 25px 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+    }
+    .program-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+    .program-card i {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      color: #003366;
+    }
+    .program-card h3 {
+      margin-bottom: 10px;
+      color: #003366;
+    }
+     .program-card p {
+      font-size: 0.95rem;
+      color: #333;
+    }
+    .cta-section {
+      text-align: center;
+      background: #003366;
+      color: #fff;
+      padding: 40px 20px;
+    }
+    .cta-section a {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 25px;
+      background: #fff;
+      color: #003366;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .cta-section a:hover {
+      background: #ffcc00;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+    <div class="logo-area">
+      <img src="images/soundhope logo.jpeg" alt="SoundHope Schools Logo">
+      <span class="school-name">SoundHope Schools</span>
+    </div>
+
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Links -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#home">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="academics.html">Academics</a></li>
+      <li><a href="programs.html" class="active">Programs</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="admissions.html">Admissions</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="testimonies.html">Testimonies</a></li>
+    </ul>
+  </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero-programs">
+    <h1>Our Programs</h1>
+  </section>
+
+  <!-- INTRO -->
+  <section class="programs-intro">
+    <h2>Explore Beyond Academics</h2>
+    <p>
+      At SoundHope Schools, we believe in raising well-rounded leaders. 
+      Beyond classroom excellence, our programs empower students with skills, creativity, 
+      teamwork, and leadership for life’s opportunities and challenges.
+    </p>
+  </section>
+
+  <!-- PROGRAM CARDS -->
+  <section class="programs-grid">
+    <div class="program-card">
+         <i class="fas fa-lightbulb"></i>
+      <h3>Entrepreneurship & Skills</h3>
+      <p>Taekwondo, Animation, Garment making and other creative pursuits to nurture innovation.</p>
+    </div>
+    <div class="program-card">
+         <i class="fas fa-robot"></i>
+      <h3>STEM & Technology</h3>
+      <p>Robotics, coding, science clubs, and innovation challenges to sharpen problem-solving skills.</p>
+    </div>
+    <div class="program-card">
+         <i class="fas fa-futbol"></i>
+      <h3>Sports & Physical Education</h3>
+      <p>Football, athletics, and more to build teamwork, fitness, and resilience.</p>
+    </div>
+    <div class="program-card">
+         <i class="fas fa-palette"></i>
+      <h3>Arts & Culture</h3>
+      <p>Music, dance, drama, and fine arts programs to cultivate creativity and cultural appreciation.</p>
+    </div>
+    <div class="program-card">
+         <i class="fas fa-users"></i>
+      <h3>Clubs & Societies</h3>
+      <p>Debate, press club, literary society, and leadership forums for personal growth and confidence.</p>
+    </div>
+    <div class="program-card">
+         <i class="fas fa-user-tie"></i>
+      <h3>Leadership & Mentorship</h3>
+      <p>Student council, peer mentoring, and leadership camps for responsibility and excellence.</p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <h2>Give Your Child More Than Education</h2>
+    <p>Enroll today and let them experience the SoundHope advantage.</p>
+    <a href="admissions.html">Start Admission</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+  <div class="footer-content">
+    <p>&copy; 2025 SoundHope Schools. All Rights Reserved.</p>
+    
+    <!-- Socials Section -->
+  <div class="social-links">
+  <a href="https://www.facebook.com/profile.php?id=100093695198230" target="_blank"><i class="fab fa-facebook-f"></i></a>
+  <a href="https://twitter.com/YourTwitterHandle" target="_blank"><i class="fab fa-twitter"></i></a>
+  <a href="https://www.instagram.com/soundhope2024?igsh=MWtyb3JreHUydHN3dA==" target="_blank"><i class="fab fa-instagram"></i></a>
+  <a href="https://www.linkedin.com/in/fatmo-monayajo-7337187b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+</div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

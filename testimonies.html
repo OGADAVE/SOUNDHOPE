@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testimonials - SoundHope Schools</title>
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Testimonials Page */
+    .testimony-page {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .testimony-page h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #003366;
+    }
+
+    .testimony-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .testimony-card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .testimony-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .testimony-card p {
+      font-style: italic;
+      color: #444;
+    }
+
+    .testimony-card h4 {
+      margin-top: 15px;
+      font-weight: bold;
+      color: #003366;
+    }
+
+    .back-link {
+      display: block;
+      margin-top: 40px;
+      text-align: center;
+    }
+    .back-link a {
+      background: #ff9800;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .back-link a:hover {
+      background: #e68900;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+    <div class="logo-area">
+      <img src="images/soundhope logo.jpeg" alt="SoundHope Schools Logo">
+      <span class="school-name">SoundHope Schools</span>
+    </div>
+
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Links -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#home">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="academics.html">Academics</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="admissions.html">Admissions</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="testimonies.html" class="active">Testimonies</a></li>
+    </ul>
+  </nav>
+  </header>
+
+  <!-- Testimonials Content -->
+  <section class="testimony-page">
+    <h2>What Our Parents, Students & Alumni Say</h2>
+    <div class="testimony-list">
+
+      <div class="testimony-card">
+        <p>"SoundHope Schools has been a blessing to our family. My daughter is excelling in all her subjects and has developed leadership skills."</p>
+        <h4>- Mr. Johnson, Parent</h4>
+      </div>
+
+      <div class="testimony-card">
+        <p>"The teachers are approachable and supportive. I enjoy my science and ICT classes the most!"</p>
+        <h4>- Aisha, Student</h4>
+      </div>
+
+      <div class="testimony-card">
+        <p>"I graduated from SoundHope five years ago. Today, I’m studying Medicine abroad and I owe my solid foundation to the school."</p>
+        <h4>- Emmanuel, Alumni</h4>
+      </div>
+
+      <div class="testimony-card">
+        <p>"What I admire most is the balance between academics and extracurriculars. My son loves both sports and his studies."</p>
+        <h4>- Mrs. Okafor, Parent</h4>
+      </div>
+
+      <div class="testimony-card">
+        <p>"SoundHope taught me discipline, teamwork, and the courage to dream big. I will always be proud to call it my school."</p>
+        <h4>- Grace, Alumni</h4>
+      </div>
+
+      <div class="testimony-card">
+        <p>"I love SoundHope because my teachers always encourage me and make learning fun."</p>
+        <h4>- Daniel, Student</h4>
+      </div>
+
+    </div>
+
+    <div class="back-link">
+      <a href="index.html">← Back to Home</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 SoundHope Schools. All rights reserved.</p>
+    <!-- Socials Section -->
+  <div class="social-links">
+  <a href="https://www.facebook.com/profile.php?id=100093695198230" target="_blank"><i class="fab fa-facebook-f"></i></a>
+  <a href="https://twitter.com/YourTwitterHandle" target="_blank"><i class="fab fa-twitter"></i></a>
+  <a href="https://www.instagram.com/soundhope2024?igsh=MWtyb3JreHUydHN3dA==" target="_blank"><i class="fab fa-instagram"></i></a>
+  <a href="https://www.linkedin.com/in/fatmo-monayajo-7337187b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+</div>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>

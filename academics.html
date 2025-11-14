@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academics | SoundHope Schools</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Hero */
+    .hero-academics {
+      background: url('images/SH-group.jpg') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 120px 20px;
+      position: relative;
+      height: 50vh;
+    }
+    .hero-academics::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.6);
+      z-index: 0;
+    }
+    .hero-academics h1, .hero-academics p {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Intro */
+    .academics-intro {
+      text-align: center;
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .academics-intro h2 {
+      color: #003366;
+      margin-bottom: 15px;
+    }
+
+    /* Alternating Sections */
+    .academic-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+      padding: 60px 10%;
+    }
+    .academic-section:nth-child(even) {
+      background: #f9f9f9;
+    }
+    .academic-text h3 {
+      color: #003366;
+      margin-bottom: 15px;
+    }
+    .academic-text p {
+      color: #333;
+      line-height: 1.6;
+    }
+    .academic-img img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    /* Highlight */
+    .highlight {
+      background: #003366;
+      color: #fff;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .highlight h2 { margin-bottom: 20px; }
+    .highlight-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 20px;
+    }
+    .highlight-item {
+      background: rgba(255,255,255,0.1);
+      padding: 20px;
+      border-radius: 10px;
+    }
+    .highlight-item h3 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: #ffcc00;
+    }
+
+    /* Responsive */
+    @media(max-width: 900px) {
+      .academic-section {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+    <div class="logo-area">
+      <img src="images/soundhope logo.jpeg" alt="SoundHope Schools Logo">
+      <span class="school-name">SoundHope Schools</span>
+    </div>
+
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Links -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#home">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="academics.html" class="active">Academics</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="admissions.html">Admissions</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="testimonies.html">Testimonies</a></li>
+    </ul>
+  </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero-academics">
+    <h1>Academics</h1>
+    <p>Don’t miss the opportunity to give your child the gift of a quality education.</p>
+  </section>
+
+  <!-- INTRO -->
+<section class="academics-intro">
+  <h2>Academic Brief</h2>
+  <p>
+    At SoundHope Schools, our focus is on building a solid academic foundation 
+    from the earliest stages of learning. Through our Kindergarten, Nursery, and 
+    Primary programs, we nurture young minds with the right values, creativity, 
+    and knowledge. Our pupils are guided step by step to develop confidence, 
+    curiosity, and excellence that prepare them for higher levels of education 
+    and lifelong success.
+  </p>
+</section>
+
+  <!-- Alternating Sections -->
+  <section class="academic-section">
+    <div class="academic-text">
+      <h3>Assessment</h3>
+      <p>
+        We combine class work, homework, projects, term papers, tests, excursions, 
+        research, and examinations to ensure holistic learning and progress evaluation.
+      </p>
+    </div>
+    <div class="academic-img">
+      <img src="images/SH-class3.jpg" alt="Students in assessment">
+    </div>
+  </section>
+
+  <section class="academic-section">
+    <div class="academic-img">
+      <img src="images/SH-class4.jpg" alt="Students doing homework">
+    </div>
+    <div class="academic-text">
+      <h3>Homework</h3>
+      <p>
+        Assignments encourage guardian involvement, helping students reinforce learning 
+        while developing responsibility, discipline, and problem-solving skills.
+      </p>
+    </div>
+  </section>
+
+  <section class="academic-section">
+    <div class="academic-text">
+      <h3>Excellence</h3>
+      <p>
+        Our tradition of success is reflected in the awards, scholarships, and recognition 
+        our students consistently achieve locally and internationally.
+      </p>
+    </div>
+    <div class="academic-img">
+      <img src="images/SH-award.jpg" alt="Award-winning students">
+    </div>
+  </section>
+
+  <!-- HIGHLIGHT -->
+  <section class="highlight">
+    <h2>Our Academic Achievements</h2>
+    <div class="highlight-stats">
+      <div class="highlight-item">
+        <h3>100+</h3>
+        <p>Awards & Recognitions</p>
+      </div>
+      <div class="highlight-item">
+        <h3>30+</h3>
+        <p>Years of Excellence</p>
+      </div>
+    </div>
+  </section>
+  <footer>
+  <div class="footer-content">
+    <p>&copy; 2025 SoundHope Schools. All Rights Reserved.</p>
+    
+    <!-- Socials Section -->
+  <div class="social-links">
+  <a href="https://www.facebook.com/profile.php?id=100093695198230" target="_blank"><i class="fab fa-facebook-f"></i></a>
+  <a href="https://twitter.com/YourTwitterHandle" target="_blank"><i class="fab fa-twitter"></i></a>
+  <a href="https://www.instagram.com/soundhope2024?igsh=MWtyb3JreHUydHN3dA==" target="_blank"><i class="fab fa-instagram"></i></a>
+  <a href="https://www.linkedin.com/in/fatmo-monayajo-7337187b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+</div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

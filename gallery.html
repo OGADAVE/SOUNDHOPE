@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | SoundHope Schools</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+
+   /* Hero section */
+.gallery-header {
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('images/SH-class2.jpg') center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+}
+
+.hero-content {
+  z-index: 1;
+}
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 40px 20px;
+    }
+    .gallery-grid img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+    .gallery-grid img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+    <div class="logo-area">
+      <img src="images/soundhope logo.jpeg" alt="SoundHope Schools Logo">
+      <span class="school-name">SoundHope Schools</span>
+    </div>
+
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Links -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#home">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="academics.html">Academics</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="admissions.html">Admissions</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="testimonies.html">Testimonies</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <!-- Hero -->
+  <section class="gallery-header">
+    <div class="hero-content">
+    <h1>Our Gallery</h1>
+    <p>A glimpse into life at SoundHope Schools</p>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery-grid">
+    <img src="images/SH-class.jpg" alt="Classroom">
+    <img src="images/SH-game2.jpg" alt="Library">
+    <img src="images/SH-gameshelf.jpg" alt="Science Lab">
+    <img src="images/SH-car.jpg" alt="Sports">
+    <img src="images/SH-music.jpg" alt="Music Class">
+    <img src="images/SH-grad.jpg" alt="Graduation">
+    <img src="images/SH-chess.jpg" alt="chess">
+    <img src="images/SH-sport.jpg" alt="sport">
+    <img src="images/SH-game.jpg" alt="game">
+    <img src="images/SH-chess2.jpg" alt="chess">
+    <img src="images/SH-car2.jpg" alt="Sports">
+    <img src="images/SH-car3.jpg" alt="sport">
+    <img src="images/SH-group.jpg" alt="Graduation">
+    <img src="images/SH-fun.jpg" alt="fun">
+    <img src="images/SH-gifts.jpg" alt="gifts">
+    <img src="images/SH-gift.jpg" alt="gift">
+    <img src="images/SH-pupilsgame.jpg" alt="Sports">
+    <img src="images/SH-robotics.jpg" alt="Robotics">
+    <img src="images/SH-swimmingpool.jpg" alt="Swimming">
+    <img src="images/SH-swimmingpool2.jpg" alt="Swimming">
+    <img src="images/SH-compound" alt="compound">
+    <img src="images/SH-campus" alt="campus">
+    <img src="images/soundhope-staff.jpg" alt="staff">
+    </section>
+
+  <footer>
+  <div class="footer-content">
+    <p>&copy; 2025 SoundHope Schools. All Rights Reserved.</p>
+    
+    <!-- Socials -->
+    <div class="social-links">
+  <a href="https://www.facebook.com/profile.php?id=100093695198230" target="_blank"><i class="fab fa-facebook-f"></i></a>
+  <a href="https://twitter.com/YourTwitterHandle" target="_blank"><i class="fab fa-twitter"></i></a>
+  <a href="https://www.instagram.com/soundhope2024?igsh=MWtyb3JreHUydHN3dA==" target="_blank"><i class="fab fa-instagram"></i></a>
+  <a href="https://www.linkedin.com/in/fatmo-monayajo-7337187b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+</div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
